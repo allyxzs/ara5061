@@ -1,0 +1,10 @@
+name: ara5061
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Animated Shorts Organizer — animated shorts organizer with cards, collections, records and shared responsibilities (ARA 5061, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5061:
+    main: src/main.cr
