@@ -1,0 +1,33 @@
+{
+ "n": 5061,
+ "name": "Animated Shorts Organizer",
+ "function": "animated shorts organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ff70a6",
+ "layout": "atelier",
+ "port": 50610,
+ "defaults": [
+  20.0,
+  5.0,
+  2.0,
+  8.0
+ ],
+ "result": [
+  15.0,
+  1.88,
+  20.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (animated shorts)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"20\" y=\"34\" width=\"80\" height=\"52\" rx=\"8\" fill=\"none\" stroke=\"#ff70a6\" stroke-width=\"6\"/><path d=\"M52 48 l24 12-24 12 Z\" fill=\"#ff70a6\"/><path d=\"M28 34 v52 M92 34 v52 M28 47 h-8 M28 73 h-8 M100 47 h-8 M100 73 h-8\" stroke=\"#ff70a6\" stroke-width=\"5\"/></svg>"
+}
